@@ -4,7 +4,7 @@ import { logger } from "npm:hono/logger";
 import * as kv from "./kv_store.tsx";
 
 const app = new Hono();
-const BASE = "/make-server-eb1c6f0f";
+const BASE = "/server";
 
 // Falls back to the original default so existing deployments keep working,
 // but you should set a real secret via `supabase secrets set ADMIN_PASSWORD=...`

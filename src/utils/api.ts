@@ -1,7 +1,7 @@
 import { projectId, publicAnonKey } from "../../utils/supabase/info";
 import type { AppState, CertificateTemplate, VerifySheet, CertificateRecord } from "../store/store";
 
-const BASE = `https://${projectId}.supabase.co/functions/v1/make-server-eb1c6f0f`;
+const BASE = `https://${projectId}.supabase.co/functions/v1/server`;
 
 // ── Admin session token ──────────────────────────────────────────────────────
 // The admin password doubles as the bearer token for authenticated writes.
